@@ -1,0 +1,11 @@
+{
+  "version": "0.1.26",
+  "notes": "Local desktop build",
+  "pub_date": "2026-03-03T00:51:43Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRUUVXZWtVWVdhaXRQbUUrUDFEOTdzQ0hZQm1kVzI3RkJ6QkMzamx0aGRNRXlZWWhneDhNVWFnMXBINXlieEltNTNmOUdZcExBNlNwYmwyMVFCcFkzTWlPL29RSldweUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzcyNDk4Nzc1CWZpbGU6YmVyYWRlcl8wLjEuMjZfeDY0LXNldHVwLmV4ZQozeUU2VmkralpPYlpTMVYyNVh0MmdaUnMyMlZWWUhmejZrazBoc0xyVDFZQzJtMjlCcU9lRDkzYmJMQXgvYnlZWHdhVFJ4bW1pUEpRbHY5VHVkVE1BUT09Cg==",
+      "url": "https://github.com/erpovy/berader/releases/download/v0.1.26/berader_0.1.26_x64-setup.exe"
+    }
+  }
+}
