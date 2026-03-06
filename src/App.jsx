@@ -41,7 +41,7 @@ const DESKTOP_UPDATE_MANUAL_URL =
 const DESKTOP_UPDATE_METADATA_URL =
   import.meta.env.VITE_DESKTOP_UPDATE_METADATA_URL ||
   'https://github.com/erpovy/berader/releases/latest/download/latest.json';
-const WEB_APP_VERSION = import.meta.env.VITE_WEB_APP_VERSION || '0.1.63';
+const WEB_APP_VERSION = '0.1.63';
 const DESKTOP_SPLASH_DURATION_MS = 8000;
 
 function App() {
